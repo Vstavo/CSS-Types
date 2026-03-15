@@ -1,0 +1,30 @@
+	*{
+        font-family: Inter, sans-serif;
+    }
+    
+    body{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: linear-gradient(135deg, blue, purple, pink);
+		min-width: 100dvw;
+		min-height: 100dvh;
+    }
+    
+    .card-border {
+	    width: 500px;
+	    height: fit-content;
+	    background-color: aliceblue;
+	    margin: 20px;
+	    padding: 40px;
+	    border-radius: 25px;
+	    border: solid 2px navy;
+	}
+
+	.text-title {
+	    font-size: 30px;
+	}
+
+	.text {
+	    font-size: 15px;
+	}
